@@ -1,7 +1,7 @@
 {
   "name": "@grinev/boardown-web",
-  "version": "0.12.0",
-  "minCompatibleVersion": "0.12.0",
+  "version": "0.13.0",
+  "minCompatibleVersion": "0.13.0",
   "description": "Local browser workspace and embeddable board server for boardown.",
   "license": "MIT",
   "type": "module",

@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.13.0
+
+- **Faster board opening**: opening a board no longer reads the Docs folder.
+  The Docs tree and each page load only when you open them, with a loading
+  state and a **Retry** if a read fails.
+- **Duplicate task IDs detected and repaired**: two tasks sharing an ID
+  (typically after merging branches) now show a warning naming every copy.
+  Their cards stay visible but are locked behind **Repair IDs**, and the next
+  edit renumbers the newer copies when that is safe, with a one-time notice
+  listing each old → new ID.
+- **Markdown text matches the board**: body text in Docs pages, the doc popup
+  and the repo Markdown preview now uses the same size as task-card titles,
+  with headings scaled to match.
+
 ## 0.12.0
 
 - **Swimlanes**: a **Swimlanes** dropdown in the Board's release header splits
