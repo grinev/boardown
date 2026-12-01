@@ -14,7 +14,9 @@ boardown ships as a **VS Code extension** that reads `.boardown/` from the open
 workspace and a **standalone desktop app** (Windows / macOS / Linux) that opens
 any project folder — both reuse the same board UI and read the same markdown
 files. A headless **CLI** (`@grinev/boardown-cli`) rounds it out for scripts and
-AI agents, driving the same `.boardown/` files from the command line.
+AI agents, driving the same `.boardown/` files from the command line, and a
+**local server** (`@grinev/boardown-web`) serves the same board UI in a browser
+tab.
 
 **AI-agent friendly.** The board *is* plain markdown in your repo, so an AI
 coding agent (Claude Code, Cursor, …) already sees it next to your code. The CLI
@@ -40,11 +42,11 @@ boardown's own board in [`.boardown/`](./.boardown/).
 
 ## Installation
 
-boardown comes as a VS Code extension, a desktop app, and a command-line tool —
-pick whichever fits your workflow. The extension is published to the VS Code
-Marketplace and Open VSX; the desktop app is attached to each
-[GitHub Release](https://github.com/grinev/boardown/releases); the CLI is on
-npm. All of them read and write the same `.boardown/` board.
+boardown comes as a VS Code extension, a desktop app, a command-line tool and a
+local web server — pick whichever fits your workflow. The extension is published
+to the VS Code Marketplace and Open VSX; the desktop app is attached to each
+[GitHub Release](https://github.com/grinev/boardown/releases); the CLI and the
+web server are on npm. All of them read and write the same `.boardown/` board.
 
 ### VS Code extension
 
