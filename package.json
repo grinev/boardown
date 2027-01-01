@@ -44,7 +44,8 @@
     "release:prepare": "node scripts/release-prepare.mjs",
     "release:rc": "node scripts/release-prepare.mjs rc",
     "release:notes:preview": "node scripts/release-notes-preview.mjs",
-    "icons": "node scripts/generate-icons.mjs"
+    "icons": "node scripts/generate-icons.mjs",
+    "audit:mcp": "npx --yes agent-config-guard@0.1.2 scan .mcp.json"
   },
   "devDependencies": {
     "@eslint/js": "^9.16.0",
